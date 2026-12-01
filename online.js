@@ -17,7 +17,7 @@
   function boot() {
 
   // ============ CONFIG: your Cloudflare tunnel URL ============
-  const API = 'https://restoration-basketball-prescribed-jpeg.trycloudflare.com';
+     //actually configured in config.js
   // ============================================================
 
   const LS_URL = 'tetris_online_url';
